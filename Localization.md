@@ -1,5 +1,3 @@
-# Localization
-
 Include the script with this line of code in your html file! Please add jquery too!
 ```html
 <script src="https://visualpage.tk/api/localization.js"></script>
