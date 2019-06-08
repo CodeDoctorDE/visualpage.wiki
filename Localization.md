@@ -6,7 +6,7 @@ Include the script with this line of code in your html file! Please add jquery t
 If you want to setup a language text, you must add the lang class to the element and write #lang to every attribute you want to localize!
 To localize the page, use the method `localize(file, errorCallback, successCallback);`!
 
-To use a custom prefix, use the method `localize(prefix, file, errorCallback, successCallback);`!
+To use a custom prefix, use the method `localize(file, errorCallback, successCallback,prefix);`!
 
 ## Example
 
