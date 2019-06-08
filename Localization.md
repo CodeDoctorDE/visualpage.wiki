@@ -10,6 +10,7 @@ To localize the page, use the method `localize(file,errorCallback,successCallbac
 
 ## Example
 
+### HTML File:
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -34,4 +35,8 @@ To localize the page, use the method `localize(file,errorCallback,successCallbac
     <p class="lang">#lang welcome</p>
 </body>
 </html>
+```
+### JSON File:
+```json
+{"welcome":"Welcome on the page!"}
 ```
