@@ -17,25 +17,32 @@ To use a custom prefix, use the method `localize(file, errorCallback, successCal
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://visualpage.tk/api/localization.js"></script>
+    <script src="https://codedoctorde.github.io/visualpage/api/localization.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Localization Example</title>
     <script>
         $(document).ready(function () {
-            localize("https://example.com/language/en.json",function(){
-                console.log("Successfully loaded the language file!");
-            },function(){
+            localize("https://codedoctorde.github.io/api/examples/localization.json",function(){
+                // Error
                 alert("Couldn't load the language file!");
+            },function(){
+                // Success
+                console.log("Successfully loaded the language file!");
             });
         });
     </script>
 </head>
 <body>
     <p class="lang">#lang welcome</p>
+    <footer>
+        Localization by github.com/CodeDoctorDE
+    </footer>
 </body>
 </html>
 ```
+See a preview from this file [here](https://codedoctorde.github.io/api/examples/localization.html)
+
 ### JSON File:
 ```json
 {"welcome":"Welcome on the page!"}
